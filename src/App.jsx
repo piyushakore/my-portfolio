@@ -176,14 +176,23 @@ function App() {
             </a>
           ))}
         </nav>
-<a
-  href="https://mail.google.com/mail/?view=cm&fs=1&to=piyushakore@gmail.com&su=Portfolio%20Enquiry"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="contact-btn"
->
-  Say Hello ↗
-</a>
+<div className="contact-actions">
+  <a
+    href="https://mail.google.com/mail/?view=cm&fs=1&to=piyushakore@gmail.com&su=Portfolio%20Enquiry"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="contact-btn"
+  >
+    Say Hello ↗
+  </a>
+
+  <a
+    href="mailto:piyushakore@gmail.com"
+    className="contact-email"
+  >
+    ✉️ piyushakore@gmail.com
+  </a>
+</div>
       </header>
 
 
