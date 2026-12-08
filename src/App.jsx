@@ -506,7 +506,7 @@ function App() {
           new opportunities.
         </p>
 
-        <a href="mailto:your.email@example.com" className="primary-button">
+        <a href="mailto:piyushakore@gmail.com" className="primary-button">
           Say Hello ↗
         </a>
 
